@@ -1,0 +1,1167 @@
+Nhà ở	B-NP
+và	O
+các	O
+tài sản	B-NP
+cho	O
+thuê	O
+kèm	O
+theo	O
+nhà	B-NP
+ở	O
+:	O
+.	O
+
+Bên A	B-NP
+đồng ý	O
+cho	O
+Bên B	B-NP
+thuê	O
+.	O
+
+Bên B	B-NP
+cũng	O
+đồng ý	O
+thuê	O
+quyền sử dụng đất	B-NP
+và	O
+một	B-NP
+căn nhà	I-NP
+5	I-NP
+tầng	I-NP
+gắn	O
+liền	O
+với	O
+quyền sử dụng đất	B-NP
+tại	O
+địa chỉ	B-NP
+xxx	I-NP
+để	O
+sử dụng	O
+làm	O
+nơi	B-NP
+để	O
+ở	O
+.	O
+
+Diện tích	B-NP
+quyền sử dụng đất	I-NP
+:	O
+150	B-NP
+m2	I-NP
+;	O
+Diện tích căn nhà	O
+:	O
+100	B-NP
+m2	I-NP
+;	O
+.	O
+
+Bên A	B-NP
+cam kết	O
+quyền sử dụng đất	B-NP
+và	O
+căn nhà	B-NP
+gắn	O
+liền	O
+trên	O
+đất	B-NP
+trên	I-NP
+là	O
+tài sản sở hữu	B-NP
+hợp pháp	O
+của	O
+Bên A	B-NP
+.	O
+Mọi	O
+tranh chấp	B-NP
+phát sinh	O
+từ	O
+tài sản	B-NP
+cho	O
+thuê	O
+trên	O
+Bên A	B-NP
+hoàn toàn	O
+chịu	O
+trách nhiệm	B-NP
+trước	O
+pháp luật	B-NP
+.	O
+
+Bàn giao	O
+và	O
+sử dụng	O
+diện tích	B-NP
+thuê	O
+:	O
+.	O
+
+Thời điểm	B-NP
+Bên A	I-NP
+bàn giao	O
+tài sản	B-NP
+thuê	O
+vào	O
+ngày	B-NP
+1	I-NP
+tháng	I-NP
+12	I-NP
+năm	I-NP
+2025	I-NP
+;	O
+.	O
+
+Bên B	B-NP
+được	O
+toàn	O
+quyền sử dụng tài sản	B-NP
+thuê	O
+kể	O
+từ	O
+thời điểm	B-NP
+được	O
+Bên A	B-NP
+bàn giao	O
+từ	O
+thời điểm	B-NP
+quy định	O
+tại	O
+Mục 2.1	B-NP
+trên	O
+đây	O
+.	O
+
+Thời hạn thuê	B-NP
+.	O
+
+Bên A	B-NP
+cam kết	O
+cho	O
+Bên B	B-NP
+thuê	O
+tài sản	B-NP
+thuê	O
+với	O
+thời hạn	B-NP
+là	O
+1	B-NP
+năm	I-NP
+kể	O
+từ	O
+ngày	B-NP
+bàn giao	O
+Tài sản	B-NP
+thuê	O
+;	O
+.	O
+
+Hết	O
+thời hạn thuê	B-NP
+nêu	O
+trên	B-NP
+.	O
+
+Nếu	O
+bên B	B-NP
+có	O
+nhu cầu	B-NP
+tiếp tục	O
+sử dụng	O
+thì	O
+Bên A	B-NP
+phải	O
+ưu tiên	O
+cho	O
+Bên B	B-NP
+tiếp tục	O
+thuê	O
+.	O
+
+Đặc cọc	B-NP
+tiền thuê	I-NP
+nhà	I-NP
+.	O
+
+Bên B	B-NP
+sẽ	O
+giao	O
+cho	O
+Bên A	B-NP
+một	I-NP
+khoản	I-NP
+tiền	I-NP
+là	O
+20000000	B-NP
+VNĐ	I-NP
+(	O
+bằng	O
+chữ	B-NP
+:	O
+Hai	B-NP
+mươi triệu	I-NP
+đồng	I-NP
+)	O
+ngay	O
+.	O
+
+Sau	B-NP
+khi	I-NP
+ký	O
+hợp đồng	B-NP
+này	O
+.	O
+
+Số	B-NP
+tiền	I-NP
+này	O
+là	O
+tiền đặt cọc	B-NP
+để	O
+đảm bảo	O
+thực hiện	O
+Hợp đồng	B-NP
+cho	O
+thuê	O
+nhà	B-NP
+.	O
+
+Nếu	O
+Bên B	B-NP
+đơn phương	O
+chấm dứt	O
+hợp đồng	B-NP
+mà	O
+không	O
+thực hiện	O
+nghĩa vụ	B-NP
+báo	O
+trước	B-NP
+tới	O
+Bên A	B-NP
+thì	O
+Bên A	B-NP
+sẽ	O
+không	O
+phải	O
+hoàn trả	O
+lại	O
+Bên B	B-NP
+số	I-NP
+tiền đặt cọc	I-NP
+này	O
+.	O
+
+Nếu	O
+Bên A	B-NP
+đơn phương	O
+chấm dứt	O
+hợp đồng	B-NP
+mà	O
+không	O
+thực hiện	O
+nghĩa vụ	B-NP
+báo	O
+trước	B-NP
+tới	O
+bên B	B-NP
+thì	O
+bên A	B-NP
+sẽ	O
+phải	O
+hoàn trả	O
+lại	O
+Bên B số	O
+tiền đặt cọc	B-NP
+và	O
+phải	O
+bồi thường	O
+thêm	O
+một	B-NP
+khoản	I-NP
+bằng	O
+chính	O
+tiền đặt cọc	B-NP
+.	O
+
+Tiền đặt cọc	B-NP
+của	O
+Bên B	B-NP
+sẽ	O
+không	O
+được	O
+dùng	O
+để	O
+thanh toán	O
+tiền thuê	B-NP
+.	O
+
+Nếu	O
+Bên B	B-NP
+vi phạm	O
+Hợp Đồng	B-NP
+làm	O
+phát sinh	O
+thiệt hại	O
+cho	O
+Bên A	B-NP
+thì	O
+Bên A	B-NP
+có	O
+quyền	B-NP
+khấu trừ	O
+tiền đặt cọc	B-NP
+để	O
+bù đắp	O
+các	O
+chi phí	B-NP
+khắc phục	O
+thiệt hại	O
+phát sinh	O
+.	O
+
+Mức	B-NP
+chi phí	I-NP
+bù đắp	O
+thiệt hại	B-NP
+sẽ	O
+được	O
+Các Bên	B-NP
+thống nhất	O
+bằng	O
+văn bản	B-NP
+.	O
+
+Vào	O
+thời điểm	B-NP
+kết thúc	O
+thời hạn thuê	B-NP
+hoặc	O
+kể	O
+từ	O
+ngày	B-NP
+chấm dứt	O
+Hợp đồng	B-NP
+,	O
+Bên A	B-NP
+sẽ	O
+hoàn	O
+lại	O
+cho	O
+Bên B	B-NP
+số	I-NP
+tiền đặt cọc	I-NP
+.	O
+
+Sau	B-NP
+khi	I-NP
+đã	O
+khấu trừ	O
+khoản	B-NP
+tiền	I-NP
+chi phí	I-NP
+để	O
+khắc phục	O
+thiệt hại	O
+(	O
+.	O
+
+Tiền thuê	B-NP
+nhà	I-NP
+:	O
+.	O
+
+5.1	B-NP
+Tiền thuê	I-NP
+nhà	I-NP
+đối với	O
+diện tích	B-NP
+thuê	O
+nêu	O
+tại	O
+mục	B-NP
+1.1	I-NP
+Điều	I-NP
+1	I-NP
+là	O
+:	O
+10000000	B-NP
+VNĐ	I-NP
+/	O
+tháng	B-NP
+(	O
+Bằng	O
+chữ	B-NP
+:	O
+Mười triệu	B-NP
+đồng	I-NP
+)	O
+.	O
+
+5.2	B-NP
+Tiền thuê	I-NP
+nhà	I-NP
+không	O
+bao gồm	O
+chi phí	B-NP
+khác	O
+như	O
+tiền	B-NP
+điện	I-NP
+,	O
+nước	B-NP
+,	O
+vệ sinh	O
+....	O
+
+Khoản	B-NP
+tiền	I-NP
+này	O
+sẽ	O
+do	O
+bên B	B-NP
+trả	O
+theo	O
+khối lượng	B-NP
+,	O
+công suất	B-NP
+sử dụng	O
+thực tế	B-NP
+của	O
+Bên B	B-NP
+hàng	I-NP
+tháng	I-NP
+,	O
+được	O
+tính	O
+theo	O
+đơn giá	B-NP
+của	O
+nhà nước	B-NP
+.	O
+
+5.3	B-NP
+Trong	O
+trường hợp	B-NP
+Bên B	I-NP
+không	O
+thanh toán	O
+tiền thuê	B-NP
+nhà	I-NP
+đúng	O
+thời hạn	B-NP
+nêu	O
+trên	B-NP
+,	O
+Bên B	B-NP
+phải	O
+trả	O
+thêm	O
+tiền	B-NP
+lãi	O
+chậm	O
+trả	O
+theo	O
+mức	B-NP
+phạt	O
+1	B-NP
+%	I-NP
+mỗi	O
+ngày	B-NP
+tính	O
+trên	O
+tổng số	B-NP
+tiền	I-NP
+chậm	O
+thanh toán	O
+.	O
+
+Nếu	O
+Bên B	B-NP
+chậm	O
+thanh toán	O
+quá	O
+15	B-NP
+ngày	I-NP
+kể	O
+từ	O
+ngày	B-NP
+đến	O
+hạn	B-NP
+thanh toán	O
+,	O
+Bên A	B-NP
+có	O
+quyền	B-NP
+đơn phương	O
+chấm dứt	O
+hợp đồng	B-NP
+thuê	O
+nhà	B-NP
+.	O
+
+Bên B	B-NP
+vẫn	O
+phải	O
+chịu	O
+trách nhiệm	B-NP
+thanh toán	O
+toàn bộ	O
+khoản	B-NP
+nợ	I-NP
+cũng	O
+như	O
+các	O
+chi phí	B-NP
+phát sinh	O
+.	O
+
+Phương thức	B-NP
+thanh toán	O
+tiền thuê	B-NP
+nhà	I-NP
+.	O
+
+6.1	B-NP
+Tiền thuê	I-NP
+nhà	I-NP
+được	O
+thanh toán	O
+theo	O
+01	B-NP
+(	O
+một	B-NP
+)	O
+tháng	B-NP
+/	O
+lần	B-NP
+vào	O
+ngày	B-NP
+05	I-NP
+(	O
+năm	B-NP
+)	O
+hàng	B-NP
+tháng	I-NP
+.	O
+
+6.2	B-NP
+Các	O
+chi phí	B-NP
+khác	O
+được	O
+bên B	B-NP
+tự	O
+thanh toán	O
+với	O
+các	O
+cơ quan	B-NP
+,	O
+đơn vị	B-NP
+có	O
+liên quan	O
+.	O
+
+Khi	B-NP
+được	O
+yêu cầu	O
+.	O
+
+6.3	B-NP
+Việc	I-NP
+thanh toán	O
+tiền thuê	B-NP
+nhà	I-NP
+được	O
+thực hiện	O
+bằng	O
+đồng tiền	B-NP
+Việt Nam	I-NP
+theo	O
+hình thức	B-NP
+trả	O
+trực tiếp	O
+bằng	O
+tiền mặt	B-NP
+.	O
+
+Quyền	B-NP
+và	O
+nghĩa vụ	B-NP
+của	O
+bên cho thuê	B-NP
+nhà	I-NP
+.	O
+
+-	O
+Yêu cầu	B-NP
+Bên B	I-NP
+thanh toán	O
+tiền thuê	B-NP
+và	O
+chi phí	B-NP
+khác	O
+đầy đủ	O
+,	O
+đúng	O
+hạn	B-NP
+theo	O
+thỏa thuận	B-NP
+trong	O
+Hợp Đồng	B-NP
+;	O
+.	O
+
+-	O
+Yêu cầu	B-NP
+Bên B	I-NP
+phải	O
+sửa chữa	O
+phần	B-NP
+hư hỏng	O
+,	O
+thiệt hại	O
+do	O
+lỗi	B-NP
+của	O
+Bên B	B-NP
+gây	O
+ra	O
+.	O
+
+Nghĩa vụ	B-NP
+của	O
+.	O
+
+-	O
+Bàn giao	O
+diện tích	B-NP
+thuê	O
+cho	O
+Bên B	B-NP
+theo	O
+đúng	O
+thời gian	B-NP
+quy định	O
+trong	O
+Hợp đồng	B-NP
+;	O
+.	O
+
+-	O
+Đảm bảo	O
+việc	B-NP
+cho	O
+thuê	O
+theo	O
+Hợp đồng	B-NP
+này	O
+là	O
+đúng	O
+quy định	B-NP
+của	O
+pháp luật	B-NP
+;	O
+.	O
+
+-	O
+Đảm bảo	O
+cho	O
+Bên B	B-NP
+thực hiện	O
+quyền	B-NP
+sử dụng	O
+diện tích	B-NP
+thuê	O
+một cách	B-NP
+độc lập	O
+và	O
+liên tục	O
+trong	O
+suốt	O
+thời hạn thuê	B-NP
+.	O
+
+Trừ	O
+trường hợp	B-NP
+vi phạm	O
+pháp luật	B-NP
+và	O
+/	O
+hoặc	O
+các	O
+quy định	B-NP
+của	O
+Hợp đồng	B-NP
+này	O
+.	O
+
+-	O
+Không	O
+xâm phạm	O
+trái phép	O
+đến	O
+tài sản	B-NP
+của	O
+Bên B	B-NP
+trong	O
+phần	B-NP
+diện tích	I-NP
+thuê	O
+.	O
+
+Nếu	O
+Bên A	B-NP
+có	O
+những	O
+hành vi	B-NP
+vi phạm	O
+gây	O
+thiệt hại	B-NP
+cho	O
+Bên B	B-NP
+trong	O
+thời gian	B-NP
+thuê	O
+thì	O
+Bên A	B-NP
+phải	O
+bồi thường	O
+.	O
+
+-	O
+Tuân thủ	O
+các	O
+nghĩa vụ	B-NP
+khác	O
+theo	O
+thỏa thuận	B-NP
+tại	O
+Hợp đồng	B-NP
+này	O
+hoặc	O
+/	O
+và	O
+các	O
+văn bản	B-NP
+kèm	O
+theo	O
+Hợp đồng	B-NP
+này	O
+;	O
+hoặc	O
+/	O
+và	O
+theo	O
+quy định	B-NP
+của	O
+pháp luật	B-NP
+Việt Nam	I-NP
+.	O
+
+Quyền	B-NP
+và	O
+nghĩa vụ	B-NP
+của	O
+bên thuê	B-NP
+nhà	I-NP
+.	O
+
+-	O
+Nhận	O
+bàn giao	O
+diện tích	B-NP
+thuê	O
+theo	O
+đúng	O
+thỏa thuận	B-NP
+trong	O
+Hợp đồng	B-NP
+;	O
+.	O
+
+-	O
+Được	B-NP
+sử dụng	O
+phần	B-NP
+diện tích	I-NP
+thuê	O
+làm	O
+nơi	B-NP
+ở	O
+và	O
+các	O
+hoạt động	B-NP
+hợp pháp	O
+khác	O
+;	O
+.	O
+
+-	O
+Yêu cầu	B-NP
+Bên A	I-NP
+sửa chữa	O
+kịp thời	O
+những	O
+hư hỏng	B-NP
+không	O
+phải	O
+do	O
+lỗi	B-NP
+của	O
+Bên B	B-NP
+trong	O
+phần	B-NP
+diện tích	I-NP
+thuê	O
+để	O
+bảo đảm	O
+an toàn	O
+;	O
+.	O
+
+-	O
+Được	B-NP
+tháo dỡ	O
+và	O
+đem	O
+ra	O
+khỏi	O
+phần	B-NP
+diện tích	I-NP
+thuê	O
+các	O
+tài sản	B-NP
+,	O
+trang thiết bị	B-NP
+của	O
+Bên B	B-NP
+đã	O
+lắp đặt	O
+trong	O
+phần	B-NP
+diện tích	I-NP
+thuê	O
+.	O
+
+Khi	B-NP
+hết	O
+thời hạn thuê	B-NP
+hoặc	O
+đơn phương	O
+chấm dứt	O
+hợp đồng	B-NP
+.	O
+
+-	O
+Sử dụng	O
+diện tích	B-NP
+thuê	O
+đúng	O
+mục đích	B-NP
+đã	O
+thỏa thuận	O
+,	O
+giữ gìn	O
+nhà	B-NP
+ở	O
+và	O
+có	O
+trách nhiệm	B-NP
+trong	O
+việc	B-NP
+sửa chữa	O
+những	O
+hư hỏng	B-NP
+do	O
+mình	O
+gây	O
+ra	O
+;	O
+.	O
+
+-	O
+Thanh toán	O
+tiền đặt cọc	B-NP
+,	O
+tiền thuê	B-NP
+đầy đủ	O
+,	O
+đúng	O
+thời hạn	B-NP
+đã	O
+thỏa thuận	O
+;	O
+.	O
+
+-	O
+Trả	O
+lại	O
+diện tích	B-NP
+thuê	O
+cho	O
+Bên A	B-NP
+.	O
+
+Khi	B-NP
+hết	O
+thời hạn thuê	B-NP
+hoặc	O
+chấm dứt	O
+Hợp đồng	B-NP
+thuê	O
+;	O
+.	O
+
+-	O
+Mọi	O
+việc	B-NP
+sửa chữa	O
+,	O
+cải tạo	O
+,	O
+lắp đặt	O
+bổ sung	O
+các	O
+trang thiết bị	B-NP
+làm	O
+ảnh hưởng	O
+đến	O
+kết cấu	B-NP
+của	O
+căn	B-NP
+phòng	I-NP
+…	O
+,	O
+Bên B	B-NP
+phải	O
+có	O
+văn bản	B-NP
+thông báo	O
+cho	O
+Bên A	B-NP
+và	O
+chỉ	O
+được	O
+tiến hành	O
+các	O
+công việc	B-NP
+này	O
+.	O
+
+Sau	B-NP
+khi	I-NP
+có	O
+sự	B-NP
+đồng ý	O
+bằng	O
+văn bản	B-NP
+của	O
+Bên A	B-NP
+;	O
+.	O
+
+-	O
+Tuân thủ	O
+một cách	B-NP
+chặt chẽ	O
+quy định	O
+tại	O
+Hợp đồng	B-NP
+này	O
+và	O
+các	O
+quy định	B-NP
+của	O
+pháp luật	B-NP
+Việt Nam	I-NP
+.	O
+
+Đơn phương	O
+chấm dứt	O
+hợp đồng	B-NP
+thuê	O
+nhà	B-NP
+:	O
+.	O
+
+Trong	O
+trường hợp	B-NP
+một	I-NP
+trong	O
+Hai Bên	B-NP
+muốn	O
+đơn phương	O
+chấm dứt	O
+Hợp đồng	B-NP
+trước	O
+hạn	B-NP
+thì	O
+phải	O
+thông báo	O
+bằng	O
+văn bản	B-NP
+cho	O
+bên	B-NP
+kia	O
+trước	B-NP
+30	I-NP
+(	O
+ba mươi	B-NP
+)	O
+ngày	B-NP
+so	O
+với	O
+ngày	B-NP
+mong muốn	O
+chấm dứt	O
+.	O
+
+Nếu	O
+một	B-NP
+trong	O
+Hai Bên	B-NP
+không	O
+thực hiện	O
+nghĩa vụ	B-NP
+thông báo	O
+cho	O
+Bên	B-NP
+kia	O
+thì	O
+sẽ	O
+phải	O
+bồi thường	O
+cho	O
+bên	B-NP
+đó	O
+một	B-NP
+khoản	I-NP
+tiền thuê	I-NP
+tương đương	O
+với	O
+thời gian	B-NP
+không	O
+thông báo	O
+và	O
+các	O
+thiệt hại	B-NP
+khác	O
+phát sinh	O
+do	O
+việc	B-NP
+chấm dứt	O
+Hợp đồng	B-NP
+trái	O
+quy định	B-NP
+.	O
+
+Điều khoản	B-NP
+thi hành	O
+.	O
+
+-	O
+Hợp đồng	B-NP
+này	O
+có	O
+hiệu lực	B-NP
+kể	O
+từ	O
+ngày	B-NP
+hai bên	I-NP
+cùng	O
+ký kết	O
+;	O
+.	O
+
+-	O
+Các Bên	B-NP
+cam kết	O
+thực hiện	O
+nghiêm chỉnh	O
+và	O
+đầy đủ	O
+các	O
+thỏa thuận	B-NP
+trong	O
+Hợp đồng	B-NP
+này	O
+trên	O
+tinh thần	B-NP
+hợp tác	O
+,	O
+thiện chí	B-NP
+;	O
+.	O
+
+-	O
+Mọi	O
+sửa đổi	B-NP
+,	O
+bổ sung	O
+đối với	O
+bất kỳ	O
+điều khoản	B-NP
+nào	O
+của	O
+Hợp đồng	B-NP
+phải	O
+được	O
+lập	O
+thành	O
+văn bản	B-NP
+,	O
+có	O
+đầy đủ	O
+chữ ký	B-NP
+của	O
+mỗi	O
+Bên	B-NP
+.	O
+
+Văn bản	B-NP
+sửa đổi	I-NP
+bổ sung	O
+Hợp đồng	B-NP
+có	O
+giá trị	B-NP
+pháp lý	I-NP
+như	O
+Hợp đồng	B-NP
+,	O
+là	O
+một	B-NP
+phần	I-NP
+không	O
+tách	O
+rời	O
+của	O
+Hợp đồng	B-NP
+này	O
+.	O
+
+-	O
+Hợp đồng	B-NP
+được	O
+lập	O
+thành	O
+02	B-NP
+(	O
+hai	B-NP
+)	O
+bản	B-NP
+có	O
+giá trị	B-NP
+như	O
+nhau	B-NP
+,	O
+mỗi	O
+Bên	B-NP
+giữ	O
+01	B-NP
+(	O
+một	B-NP
+)	O
+bản	B-NP
+để	O
+thực hiện	O
+.	O

@@ -1,0 +1,972 @@
+[
+  {
+    "clause": "Nhà ở và các tài sản cho thuê kèm theo nhà ở:.",
+    "entities": []
+  },
+  {
+    "clause": "Bên A đồng ý cho Bên B thuê.",
+    "entities": [
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 0,
+        "end": 5
+      },
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 17,
+        "end": 22
+      }
+    ]
+  },
+  {
+    "clause": "Bên B cũng đồng ý thuê quyền sử dụng đất và một căn nhà 5 tầng gắn liền với quyền sử dụng đất tại địa chỉ xxx để sử dụng làm nơi để ở.",
+    "entities": [
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 0,
+        "end": 5
+      }
+    ]
+  },
+  {
+    "clause": "Diện tích quyền sử dụng đất:150m2; Diện tích căn nhà :100m2;.",
+    "entities": []
+  },
+  {
+    "clause": "Bên A cam kết quyền sử sụng đất và căn nhà gắn liền trên đất trên là tài sản sở hữu hợp pháp của Bên A. Mọi tranh chấp phát sinh từ tài sản cho thuê trên Bên A hoàn toàn chịu trách nhiệm trước pháp luật.",
+    "entities": [
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 0,
+        "end": 5
+      },
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 97,
+        "end": 102
+      },
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 154,
+        "end": 159
+      },
+      {
+        "text": "chịu trách nhiệm",
+        "label": "PENALTY",
+        "start": 170,
+        "end": 186
+      },
+      {
+        "text": "pháp luật",
+        "label": "LAW",
+        "start": 193,
+        "end": 202
+      }
+    ]
+  },
+  {
+    "clause": "Bàn giao và sử dụng diện tích thuê:.",
+    "entities": []
+  },
+  {
+    "clause": "Thời điểm Bên A bàn giao tài sản thuê vào ngày 1 tháng 12 năm 2025;.",
+    "entities": [
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 10,
+        "end": 15
+      },
+      {
+        "text": "ngày 1 tháng 12 năm 2025",
+        "label": "DATE",
+        "start": 42,
+        "end": 66
+      }
+    ]
+  },
+  {
+    "clause": "Bên B được toàn quyền sử dụng tài sản thuê kể từ thời điểm được Bên A bàn giao từ thời điểm quy định tại Mục 2.1 trên đây.",
+    "entities": [
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 0,
+        "end": 5
+      },
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 64,
+        "end": 69
+      }
+    ]
+  },
+  {
+    "clause": "Thời hạn thuê.",
+    "entities": []
+  },
+  {
+    "clause": "Bên A cam kết cho Bên B thuê tài sản thuê với thời hạn là 1 năm kể từ ngày bàn giao Tài sản thuê;.",
+    "entities": [
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 0,
+        "end": 5
+      },
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 18,
+        "end": 23
+      },
+      {
+        "text": "1 năm",
+        "label": "DURATION",
+        "start": 58,
+        "end": 63
+      }
+    ]
+  },
+  {
+    "clause": "Hết thời hạn thuê nêu trên.",
+    "entities": []
+  },
+  {
+    "clause": "Nếu bên B có nhu cầu tiếp tục sử dụng thì Bên A phải ưu tiên cho Bên B tiếp tục thuê.",
+    "entities": [
+      {
+        "text": "bên B",
+        "label": "PARTY",
+        "start": 4,
+        "end": 9
+      },
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 42,
+        "end": 47
+      },
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 65,
+        "end": 70
+      }
+    ]
+  },
+  {
+    "clause": "Đặc cọc tiền thuê nhà.",
+    "entities": [
+      {
+        "text": "tiền thuê nhà",
+        "label": "MONEY",
+        "start": 8,
+        "end": 21
+      }
+    ]
+  },
+  {
+    "clause": "Bên B sẽ giao cho Bên A một khoản tiền là 20000000 VNĐ (bằng chữ: Hai mươi triệu đông) ngay.",
+    "entities": [
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 0,
+        "end": 5
+      },
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 18,
+        "end": 23
+      },
+      {
+        "text": "một khoản tiền",
+        "label": "MONEY",
+        "start": 24,
+        "end": 38
+      },
+      {
+        "text": "20000000 VNĐ",
+        "label": "MONEY",
+        "start": 42,
+        "end": 54
+      }
+    ]
+  },
+  {
+    "clause": "Sau khi ký hợp đồng này.",
+    "entities": []
+  },
+  {
+    "clause": "Số tiền này là tiền đặt cọc để đảm bảm thực hiện Hợp đồng cho thuê nhà.",
+    "entities": [
+      {
+        "text": "Số tiền",
+        "label": "MONEY",
+        "start": 0,
+        "end": 7
+      },
+      {
+        "text": "tiền đặt cọc",
+        "label": "MONEY",
+        "start": 15,
+        "end": 27
+      }
+    ]
+  },
+  {
+    "clause": "Nếu Bên B đơn phương chấm dứt hợp đồng mà không thực hiện nghĩa vụ báo trước tới Bên A thì Bên A sẽ không phải hoàn trả lại Bên B số tiền đặt cọc này.",
+    "entities": [
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 4,
+        "end": 9
+      },
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 81,
+        "end": 86
+      },
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 91,
+        "end": 96
+      },
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 124,
+        "end": 129
+      },
+      {
+        "text": "số tiền đặt cọc",
+        "label": "MONEY",
+        "start": 130,
+        "end": 145
+      }
+    ]
+  },
+  {
+    "clause": "Nếu Bên A đơn phương chấm dứt hợp đồng mà không thực hiện nghĩa vụ báo trước tới bên B thì bên A sẽ phải hoàn trả lại Bên B số tiền đặt cọc và phải bồi thường thêm một khoản bằng chính tiền đặt cọc.",
+    "entities": [
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 4,
+        "end": 9
+      },
+      {
+        "text": "bên B",
+        "label": "PARTY",
+        "start": 81,
+        "end": 86
+      },
+      {
+        "text": "bên A",
+        "label": "PARTY",
+        "start": 91,
+        "end": 96
+      },
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 118,
+        "end": 123
+      },
+      {
+        "text": "số tiền đặt cọc",
+        "label": "MONEY",
+        "start": 124,
+        "end": 139
+      },
+      {
+        "text": "bồi thường",
+        "label": "PENALTY",
+        "start": 148,
+        "end": 158
+      },
+      {
+        "text": "tiền đặt cọc",
+        "label": "MONEY",
+        "start": 185,
+        "end": 197
+      }
+    ]
+  },
+  {
+    "clause": "Tiền đặt cọc của Bên B sẽ không được dùng để thanh toán tiền thuê.",
+    "entities": [
+      {
+        "text": "Tiền đặt cọc",
+        "label": "MONEY",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 17,
+        "end": 22
+      },
+      {
+        "text": "tiền thuê",
+        "label": "MONEY",
+        "start": 56,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "clause": "Nếu Bên B vi phạm Hợp Đồng làm phát sinh thiệt hại cho Bên A thì Bên A có quyền khấu trừ tiền đặt cọc để bù đắp các chi phí khắc phục thiệt hại phát sinh.",
+    "entities": [
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 4,
+        "end": 9
+      },
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 55,
+        "end": 60
+      },
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 65,
+        "end": 70
+      },
+      {
+        "text": "khấu trừ",
+        "label": "PENALTY",
+        "start": 80,
+        "end": 88
+      },
+      {
+        "text": "tiền đặt cọc",
+        "label": "MONEY",
+        "start": 89,
+        "end": 101
+      }
+    ]
+  },
+  {
+    "clause": "Mức chi phí bù đắp thiệt hại sẽ được Các Bên thống nhất bằng văn bản.",
+    "entities": [
+      {
+        "text": "Các Bên",
+        "label": "PARTY",
+        "start": 37,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "clause": "Vào thời điểm kết thúc thời hạn thuê hoặc kể từ ngày chấm dứt Hợp đồng, Bên A sẽ hoàn lại cho Bên B số tiền đặt cọc.",
+    "entities": [
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 72,
+        "end": 77
+      },
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 94,
+        "end": 99
+      },
+      {
+        "text": "số tiền đặt cọc",
+        "label": "MONEY",
+        "start": 100,
+        "end": 115
+      }
+    ]
+  },
+  {
+    "clause": "Sau khi đã khấu trừ khoản tiền chi phí để khắc phục thiệt hại (.",
+    "entities": [
+      {
+        "text": "khấu trừ",
+        "label": "PENALTY",
+        "start": 11,
+        "end": 19
+      },
+      {
+        "text": "khoản tiền chi phí",
+        "label": "MONEY",
+        "start": 20,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "clause": "Tiền thuê nhà:.",
+    "entities": [
+      {
+        "text": "Tiền thuê nhà",
+        "label": "MONEY",
+        "start": 0,
+        "end": 13
+      }
+    ]
+  },
+  {
+    "clause": "5.1 Tiền thuê nhà đối với diện tích thuê nêu tại mục 1.1 Điều 1 là: 10000000 VNĐ/tháng (Bằng chữ: Mười triệu đồng).",
+    "entities": [
+      {
+        "text": "Tiền thuê nhà",
+        "label": "MONEY",
+        "start": 4,
+        "end": 17
+      },
+      {
+        "text": "10000000 VNĐ/tháng",
+        "label": "MONEY",
+        "start": 68,
+        "end": 86
+      }
+    ]
+  },
+  {
+    "clause": "5.2 Tiền thuê nhà không bao gồm chi phí khác như tiền điện, nước, vệ sinh....",
+    "entities": [
+      {
+        "text": "Tiền thuê nhà",
+        "label": "MONEY",
+        "start": 4,
+        "end": 17
+      },
+      {
+        "text": "tiền điện",
+        "label": "MONEY",
+        "start": 49,
+        "end": 58
+      }
+    ]
+  },
+  {
+    "clause": "Khoản tiền này sẽ do bên B trả theo khối lượng, công suất sử dụng thực tế của Bên B hàng tháng, được tính theo đơn giá của nhà nước.",
+    "entities": [
+      {
+        "text": "Khoản tiền",
+        "label": "MONEY",
+        "start": 0,
+        "end": 10
+      },
+      {
+        "text": "bên B",
+        "label": "PARTY",
+        "start": 21,
+        "end": 26
+      },
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 78,
+        "end": 83
+      }
+    ]
+  },
+  {
+    "clause": "5.3 Trong trường hợp Bên B không thanh toán tiền thuê nhà đúng thời hạn nêu trên , Bên B phải trả thêm tiền lãi chậm trả theo mức phạt 1% mỗi ngày tính trên tổng số tiền chậm thanh toán.",
+    "entities": [
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 21,
+        "end": 26
+      },
+      {
+        "text": "tiền thuê nhà",
+        "label": "MONEY",
+        "start": 44,
+        "end": 57
+      },
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 83,
+        "end": 88
+      },
+      {
+        "text": "mức phạt",
+        "label": "PENALTY",
+        "start": 126,
+        "end": 134
+      },
+      {
+        "text": "1% mỗi ngày",
+        "label": "RATE",
+        "start": 135,
+        "end": 146
+      },
+      {
+        "text": "số tiền",
+        "label": "MONEY",
+        "start": 162,
+        "end": 169
+      }
+    ]
+  },
+  {
+    "clause": "Nếu Bên B chậm thanh toán quá 15 ngày kể từ ngày đến hạn thanh toán , Bên A có quyền đơn phương chấm dứt hợp đồng thuê nhà.",
+    "entities": [
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 4,
+        "end": 9
+      },
+      {
+        "text": "15 ngày",
+        "label": "DURATION",
+        "start": 30,
+        "end": 37
+      },
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 70,
+        "end": 75
+      }
+    ]
+  },
+  {
+    "clause": "Bên B vẫn phải chịu trách nhiệm thanh toán toàn bộ khoản nợ cũng như các chi phí phát sinh.",
+    "entities": [
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 0,
+        "end": 5
+      },
+      {
+        "text": "chịu trách nhiệm",
+        "label": "PENALTY",
+        "start": 15,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "clause": "Phương thức thanh toán tiền thuê nhà.",
+    "entities": [
+      {
+        "text": "tiền thuê nhà",
+        "label": "MONEY",
+        "start": 23,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "clause": "6.1 Tiền thuê nhà được thanh toán theo 01 (một) tháng/lần vào ngày 05 (năm) hàng tháng.",
+    "entities": [
+      {
+        "text": "Tiền thuê nhà",
+        "label": "MONEY",
+        "start": 4,
+        "end": 17
+      },
+      {
+        "text": "01 (một) tháng",
+        "label": "DURATION",
+        "start": 39,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "clause": "6.2 Các chi phí khác được bên B tự thanh toán với các cơ quan, đơn vị có liên quan.",
+    "entities": [
+      {
+        "text": "bên B",
+        "label": "PARTY",
+        "start": 26,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "clause": "Khi được yêu cầu.",
+    "entities": []
+  },
+  {
+    "clause": "6.3 Việc thanh toán tiền thuê nhà được thực hiện bằng đồng tiền Việt Nam theo hình thức trả trực tiếp bằng tiền mặt.",
+    "entities": [
+      {
+        "text": "tiền thuê nhà",
+        "label": "MONEY",
+        "start": 20,
+        "end": 33
+      }
+    ]
+  },
+  {
+    "clause": "Quyền và nghĩa vụ của bên cho thuê nhà.",
+    "entities": [
+      {
+        "text": "bên cho thuê",
+        "label": "PARTY",
+        "start": 22,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "clause": "- Yêu cầu Bên B thanh toán tiền thuê và chi phí khác đầy đủ, đúng hạn theo thoả thuận trong Hợp Đồng;.",
+    "entities": [
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 10,
+        "end": 15
+      },
+      {
+        "text": "tiền thuê",
+        "label": "MONEY",
+        "start": 27,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "clause": "- Yêu cầu Bên B phải sửa chữa phần hư hỏng, thiệt hại do lỗi của Bên B gây ra.",
+    "entities": [
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 10,
+        "end": 15
+      },
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 65,
+        "end": 70
+      }
+    ]
+  },
+  {
+    "clause": "Nghĩa vụ của.",
+    "entities": []
+  },
+  {
+    "clause": "- Bàn giao diện tích thuê cho Bên B theo đúng thời gian quy định trong Hợp đồng;.",
+    "entities": [
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 30,
+        "end": 35
+      }
+    ]
+  },
+  {
+    "clause": "- Đảm bảo việc cho thuê theo Hợp đồng này là đúng quy định của pháp luật;.",
+    "entities": [
+      {
+        "text": "quy định của pháp luật",
+        "label": "LAW",
+        "start": 50,
+        "end": 72
+      }
+    ]
+  },
+  {
+    "clause": "- Đảm bảo cho Bên B thực hiện quyền sử dụng diện tích thuê một cách độc lập và liên tục trong suốt thời hạn thuê.",
+    "entities": [
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 14,
+        "end": 19
+      }
+    ]
+  },
+  {
+    "clause": "Trừ trường hợp vi phạm pháp luật và/hoặc các quy định của Hợp đồng này.",
+    "entities": [
+      {
+        "text": "pháp luật",
+        "label": "LAW",
+        "start": 23,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "clause": "- Không xâm phạm trái phép đến tài sản của Bên B trong phần diện tích thuê.",
+    "entities": [
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 43,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "clause": "Nếu Bên A có những hành vi vi phạm gây thiệt hại cho Bên B trong thời gian thuê thì Bên A phải bồi thường.",
+    "entities": [
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 4,
+        "end": 9
+      },
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 53,
+        "end": 58
+      },
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 84,
+        "end": 89
+      },
+      {
+        "text": "bồi thường",
+        "label": "PENALTY",
+        "start": 95,
+        "end": 105
+      }
+    ]
+  },
+  {
+    "clause": "- Tuân thủ các nghĩa vụ khác theo thoả thuận tại Hợp đồng này hoặc/và các văn bản kèm theo Hợp đồng này; hoặc/và theo quy định của pháp luật Việt Nam.",
+    "entities": [
+      {
+        "text": "quy định của pháp luật Việt Nam",
+        "label": "LAW",
+        "start": 118,
+        "end": 149
+      }
+    ]
+  },
+  {
+    "clause": "Quyền và nghĩa vụ của bên thuê nhà.",
+    "entities": [
+      {
+        "text": "bên thuê",
+        "label": "PARTY",
+        "start": 22,
+        "end": 30
+      }
+    ]
+  },
+  {
+    "clause": "- Nhận bàn giao diện tích thuê theo đúng thoả thuận trong Hợp đồng;.",
+    "entities": []
+  },
+  {
+    "clause": "- Được sử dụng phần diện tích thuê làm nơi ở và các hoạt động hợp pháp khác;.",
+    "entities": []
+  },
+  {
+    "clause": "- Yêu cầu Bên A sửa chữa kịp thời những hư hỏng không phải do lỗi của Bên B trong phần diện tích thuê để bảo đảm an toàn;.",
+    "entities": [
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 10,
+        "end": 15
+      },
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 70,
+        "end": 75
+      }
+    ]
+  },
+  {
+    "clause": "- Được tháo dỡ và đem ra khỏi phần diện tích thuê các tài sản, trang thiết bị của Bên B đã lắp đặt trong phần diện tích thuê.",
+    "entities": [
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 82,
+        "end": 87
+      }
+    ]
+  },
+  {
+    "clause": "Khi hết thời hạn thuê hoặc đơn phương chấm dứt hợp đồng.",
+    "entities": []
+  },
+  {
+    "clause": "- Sử dụng diện tích thuê đúng mục đích đã thỏa thuận, giữ gìn nhà ở và có trách nhiệm trong việc sửa chữa những hư hỏng do mình gây ra;.",
+    "entities": []
+  },
+  {
+    "clause": "- Thanh toán tiền đặt cọc, tiền thuê đầy đủ, đúng thời hạn đã thỏa thuận;.",
+    "entities": [
+      {
+        "text": "tiền đặt cọc",
+        "label": "MONEY",
+        "start": 13,
+        "end": 25
+      },
+      {
+        "text": "tiền thuê",
+        "label": "MONEY",
+        "start": 27,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "clause": "- Trả lại diện tích thuê cho Bên A.",
+    "entities": [
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 29,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "clause": "Khi hết thời hạn thuê hoặc chấm dứt Hợp đồng thuê;.",
+    "entities": []
+  },
+  {
+    "clause": "- Mọi việc sửa chữa, cải tạo, lắp đặt bổ sung các trang thiết bị làm ảnh hưởng đến kết cấu của căn phòng…, Bên B phải có văn bản thông báo cho Bên A và chỉ được tiến hành các công việc này.",
+    "entities": [
+      {
+        "text": "Bên B",
+        "label": "PARTY",
+        "start": 107,
+        "end": 112
+      },
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 143,
+        "end": 148
+      }
+    ]
+  },
+  {
+    "clause": "Sau khi có sự đồng ý bằng văn bản của Bên A;.",
+    "entities": [
+      {
+        "text": "Bên A",
+        "label": "PARTY",
+        "start": 38,
+        "end": 43
+      }
+    ]
+  },
+  {
+    "clause": "- Tuân thủ một cách chặt chẽ quy định tại Hợp đồng này và các quy định của pháp luật Việt Nam.",
+    "entities": [
+      {
+        "text": "quy định của pháp luật Việt Nam",
+        "label": "LAW",
+        "start": 62,
+        "end": 93
+      }
+    ]
+  },
+  {
+    "clause": "Đơn phương chấm dứt hợp đồng thuê nhà:.",
+    "entities": []
+  },
+  {
+    "clause": "Trong trường hợp một trong Hai Bên muốn đơn phương chấm dứt Hợp đồng trước hạn thì phải thông báo bằng văn bản cho bên kia trước 30 (ba mươi) ngày so với ngày mong muốn chấm dứt.",
+    "entities": [
+      {
+        "text": "Hai Bên",
+        "label": "PARTY",
+        "start": 27,
+        "end": 34
+      },
+      {
+        "text": "30 (ba mươi) ngày",
+        "label": "DURATION",
+        "start": 129,
+        "end": 146
+      }
+    ]
+  },
+  {
+    "clause": "Nếu một trong Hai Bên không thực hiện nghĩa vụ thông báo cho Bên kia thì sẽ phải bồi thường cho bên đó một khoản tiền thuê tương đương với thời gian không thông báo và các thiệt hại khác phát sinh do việc chấm dứt Hợp đồng trái quy định.",
+    "entities": [
+      {
+        "text": "Hai Bên",
+        "label": "PARTY",
+        "start": 14,
+        "end": 21
+      },
+      {
+        "text": "bồi thường",
+        "label": "PENALTY",
+        "start": 81,
+        "end": 91
+      },
+      {
+        "text": "một khoản tiền thuê",
+        "label": "MONEY",
+        "start": 103,
+        "end": 122
+      }
+    ]
+  },
+  {
+    "clause": "Điều khoản thi hành.",
+    "entities": []
+  },
+  {
+    "clause": "- Hợp đồng này có hiệu lực kể từ ngày hai bên cùng ký kết;.",
+    "entities": [
+      {
+        "text": "hai bên",
+        "label": "PARTY",
+        "start": 38,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "clause": "- Các Bên cam kết thực hiện nghiêm chỉnh và đầy đủ các thoả thuận trong Hợp đồng này trên tinh thần hợp tác, thiện chí;.",
+    "entities": [
+      {
+        "text": "Các Bên",
+        "label": "PARTY",
+        "start": 2,
+        "end": 9
+      }
+    ]
+  },
+  {
+    "clause": "- Mọi sửa đổi, bổ sung đối với bất kỳ điều khoản nào của Hợp đồng phải được lập thành văn bản, có đầy đủ chữ ký của mỗi Bên.",
+    "entities": []
+  },
+  {
+    "clause": "Văn bản sửa đổi bổ sung Hợp đồng có giá trị pháp lý như Hợp đồng, là một phần không tách rời của Hợp đồng này.",
+    "entities": []
+  },
+  {
+    "clause": "- Hợp đồng được lập thành 02 (hai) bản có giá trị như nhau, mỗi Bên giữ 01 (một) bản để thực hiện.",
+    "entities": []
+  }
+]

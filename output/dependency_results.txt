@@ -1,0 +1,1582 @@
+Mệnh đề: Nhà ở và các tài sản cho thuê kèm theo nhà ở : .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Nhà ở                    7         nsubj          
+2    và                       4         cc             
+3    các                      4         det            
+4    tài sản                  1         conj           
+5    cho                      0         root           
+6    thuê                     5         obj            
+7    kèm                      5         xcomp          
+8    theo                     9         case           
+9    nhà                      7         obl:comp       
+10   ở                        9         compound:vmod  
+11   :                        7         punct          
+12   .                        5         punct          
+
+=======================================================
+
+Mệnh đề: Bên A đồng ý cho Bên B thuê .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Bên                      3         nsubj          
+2    A                        1         compound       
+3    đồng ý                   0         root           
+4    cho                      5         case           
+5    Bên                      3         obl:comp       
+6    B                        5         compound       
+7    thuê                     3         xcomp          
+8    .                        3         punct          
+
+=======================================================
+
+Mệnh đề: Bên B cũng đồng ý thuê quyền sử dụng đất và một căn nhà 5 tầng gắn liền với quyền sử dụng đất tại địa chỉ xxx để sử dụng làm nơi để ở .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Bên                      4         nsubj          
+2    B                        1         compound       
+3    cũng                     4         advmod         
+4    đồng ý                   0         root           
+5    thuê                     4         xcomp          
+6    quyền                    4         obj            
+7    sử dụng                  6         acl:subj       
+8    đất                      7         obj            
+9    và                       12        cc             
+10   một                      12        nummod         
+11   căn                      10        clf            
+12   nhà                      6         conj           
+13   5                        14        nummod         
+14   tầng                     12        nmod           
+15   gắn                      14        acl:subj       
+16   liền                     15        advmod         
+17   với                      18        case           
+18   quyền                    15        obl            
+19   sử dụng                  18        acl:subj       
+20   đất                      19        obj            
+21   tại                      22        case           
+22   địa chỉ                  18        nmod           
+23   xxx                      22        compound       
+24   để                       25        mark:pcomp     
+25   sử dụng                  4         advcl:objective
+26   làm                      25        xcomp          
+27   nơi                      26        obj            
+28   để                       29        mark:pcomp     
+29   ở                        26        advcl:objective
+30   .                        4         punct          
+
+=======================================================
+
+Mệnh đề: Diện tích quyền sử dụng đất : 150 m2 ; Diện tích căn nhà : 100 m2 ; .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Diện tích                0         root           
+2    quyền                    1         nmod           
+3    sử dụng                  2         compound       
+4    đất                      3         compound       
+5    :                        7         punct          
+6    150                      7         nummod         
+7    m2                       1         appos          
+8    ;                        9         punct          
+9    Diện tích                1         appos          
+10   căn                      11        det:clf        
+11   nhà                      9         nmod           
+12   :                        14        punct          
+13   100                      14        nummod         
+14   m2                       9         appos          
+15   ;                        14        punct          
+16   .                        1         punct          
+
+=======================================================
+
+Mệnh đề: Bên A cam kết quyền sử sụng đất và căn nhà gắn liền trên đất trên là tài sản sở hữu hợp pháp của Bên A. Mọi tranh chấp phát sinh từ tài sản cho thuê trên Bên A hoàn toàn chịu trách nhiệm trước pháp luật .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Bên                      15        nsubj:nn       
+2    A cam kết                1         nmod           
+3    quyền                    2         compound       
+4    sử sụng                  3         compound       
+5    đất                      4         compound       
+6    và                       8         cc             
+7    căn                      8         det:clf        
+8    nhà                      5         conj           
+9    gắn                      8         acl:subj       
+10   liền                     9         compound:svc   
+11   trên                     12        case           
+12   đất                      9         obl            
+13   trên                     12        compound       
+14   là                       15        cop            
+15   tài sản                  31        csubj          
+16   sở hữu                   15        compound       
+17   hợp pháp                 16        amod           
+18   của                      19        case           
+19   Bên                      15        nmod:poss      
+20   A.                       19        compound       
+21   Mọi                      22        det            
+22   tranh chấp               19        nmod           
+23   phát sinh                22        acl:subj       
+24   từ                       25        case           
+25   tài sản                  22        nmod           
+26   cho                      25        acl:subj       
+27   thuê                     25        nmod           
+28   trên                     29        case           
+29   Bên A                    31        obl            
+30   hoàn toàn                31        advmod:adj     
+31   chịu                     0         root           
+32   trách nhiệm              31        obj            
+33   trước                    34        case           
+34   pháp luật                31        obl            
+35   .                        31        punct          
+
+=======================================================
+
+Mệnh đề: Bàn giao và sử dụng diện tích thuê : .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Bàn giao                 0         root           
+2    và                       3         cc             
+3    sử dụng                  1         conj           
+4    diện tích                3         obj            
+5    thuê                     4         compound:vmod  
+6    :                        1         punct          
+7    .                        1         punct          
+
+=======================================================
+
+Mệnh đề: Thời điểm Bên A bàn giao tài sản thuê vào ngày 1 tháng 12 năm 2025 ; .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Thời điểm                4         nsubj          
+2    Bên                      1         nmod           
+3    A                        2         compound       
+4    bàn giao                 0         root           
+5    tài sản                  4         obj            
+6    thuê                     4         xcomp          
+7    vào                      8         case           
+8    ngày                     6         obl:tmod       
+9    1                        8         nummod         
+10   tháng                    9         flat:number    
+11   12                       12        nummod         
+12   năm                      8         nmod           
+13   2025                     12        compound       
+14   ;                        4         punct          
+15   .                        4         punct          
+
+=======================================================
+
+Mệnh đề: Bên B được toàn quyền sử dụng tài sản thuê kể từ thời điểm được Bên A bàn giao từ thời điểm quy định tại Mục 2.1 trên đây .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Bên                      4         nsubj:pass     
+2    B                        1         compound       
+3    được                     4         aux:pass       
+4    toàn quyền               14        obl:agent      
+5    sử dụng                  4         acl:subj       
+6    tài sản                  5         obj            
+7    thuê                     6         acl:subj       
+8    kể                       14        punct          
+9    từ                       10        case           
+10   thời điểm                14        obl:tmod       
+11   được                     14        aux:pass       
+12   Bên                      14        obl:agent      
+13   A                        12        compound       
+14   bàn giao                 0         root           
+15   từ                       16        case           
+16   thời điểm                14        obl:tmod       
+17   quy định                 16        compound       
+18   tại                      19        case           
+19   Mục 2.1                  16        nmod           
+20   trên                     21        case           
+21   đây                      16        nmod           
+22   .                        4         punct          
+
+=======================================================
+
+Mệnh đề: Thời hạn thuê .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Thời hạn                 2         nsubj          
+2    thuê                     0         root           
+3    .                        2         punct          
+
+=======================================================
+
+Mệnh đề: Bên A cam kết cho Bên B thuê tài sản thuê với thời hạn là 1 năm kể từ ngày bàn giao Tài sản thuê ; .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Bên                      6         nsubj          
+2    A cam kết                1         compound       
+3    cho                      4         case           
+4    Bên                      1         nmod           
+5    B                        4         compound       
+6    thuê                     13        csubj          
+7    tài sản                  6         obj            
+8    thuê                     7         compound:vmod  
+9    với                      10        case           
+10   thời hạn                 8         obl:with       
+11   là                       13        cop            
+12   1                        13        nummod         
+13   năm                      0         root           
+14   kể                       13        punct          
+15   từ                       16        case           
+16   ngày                     14        obl:comp       
+17   bàn giao                 16        acl:subj       
+18   Tài sản                  17        obj            
+19   thuê                     18        compound:vmod  
+20   ;                        13        punct          
+21   .                        6         punct          
+
+=======================================================
+
+Mệnh đề: Hết thời hạn thuê nêu trên .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Hết                      0         root           
+2    thời hạn                 1         obj            
+3    thuê                     4         case           
+4    nêu                      1         obj            
+5    trên                     4         nmod           
+6    .                        1         punct          
+
+=======================================================
+
+Mệnh đề: Nếu bên B có nhu cầu tiếp tục sử dụng thì Bên A phải ưu tiên cho Bên B tiếp tục thuê .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Nếu                      4         mark           
+2    bên                      4         nsubj          
+3    B                        2         compound       
+4    có                       11        advcl          
+5    nhu cầu                  4         obj            
+6    tiếp tục                 5         acl:subj       
+7    sử dụng                  6         xcomp          
+8    thì                      11        mark           
+9    Bên A                    11        nsubj          
+10   phải                     11        aux            
+11   ưu tiên                  0         root           
+12   cho                      13        case           
+13   Bên                      11        obl:comp       
+14   B                        13        compound       
+15   tiếp tục                 11        xcomp          
+16   thuê                     15        xcomp          
+17   .                        11        punct          
+
+=======================================================
+
+Mệnh đề: Bên B sẽ giao cho Bên A một khoản tiền là 20000000 VNĐ ( bằng chữ : Hai mươi triệu đông ) ngay .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Bên                      4         nsubj          
+2    B                        1         compound       
+3    sẽ                       4         advmod         
+4    giao                     0         root           
+5    cho                      6         case           
+6    Bên                      4         obl:comp       
+7    A                        6         compound       
+8    một                      9         nummod         
+9    khoản                    4         obj            
+10   tiền                     9         nmod           
+11   là                       12        cop            
+12   20000000                 10        acl:subj       
+13   VNĐ                      12        compound       
+14   (                        16        punct          
+15   bằng                     16        case           
+16   chữ                      12        obl            
+17   :                        20        punct          
+18   Hai mươi                 20        nummod         
+19   triệu                    20        nummod         
+20   đông                     15        nmod           
+21   )                        20        punct          
+22   ngay                     4         parataxis      
+23   .                        4         punct          
+
+=======================================================
+
+Mệnh đề: Sau khi ký hợp đồng này .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Sau                      2         case           
+2    khi                      0         root           
+3    ký                       2         acl:tmod       
+4    hợp đồng                 3         obj            
+5    này                      4         det:pmod       
+6    .                        1         punct          
+
+=======================================================
+
+Mệnh đề: Số tiền này là tiền đặt cọc để đảm bảm thực hiện Hợp đồng cho thuê nhà .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Số                       5         nsubj          
+2    tiền                     1         nmod           
+3    này                      2         det:pmod       
+4    là                       5         cop            
+5    tiền                     0         root           
+6    đặt cọc                  5         compound       
+7    để                       8         mark:pcomp     
+8    đảm bảm                  9         nsubj          
+9    thực hiện                5         advcl:objective
+10   Hợp đồng                 9         obj            
+11   cho                      12        case           
+12   thuê                     9         obl:comp       
+13   nhà                      12        obj            
+14   .                        5         punct          
+
+=======================================================
+
+Mệnh đề: Nếu Bên B đơn phương chấm dứt hợp đồng mà không thực hiện nghĩa vụ báo trước tới Bên A thì Bên A sẽ không phải hoàn trả lại Bên B số tiền đặt cọc này .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Nếu                      5         mark           
+2    Bên                      5         nsubj          
+3    B                        2         compound       
+4    đơn phương               5         advmod         
+5    chấm dứt                 20        advcl          
+6    hợp đồng                 5         obj            
+7    mà                       9         mark           
+8    không                    9         advmod:neg     
+9    thực hiện                20        advcl          
+10   nghĩa vụ                 9         obj            
+11   báo                      10        nmod           
+12   trước                    11        compound       
+13   tới                      9         obl            
+14   Bên A                    13        obj            
+15   thì                      20        mark           
+16   Bên A                    20        nsubj          
+17   sẽ                       20        advmod         
+18   không                    19        advmod:neg     
+19   phải                     20        aux            
+20   hoàn trả                 0         root           
+21   lại                      20        compound:svc   
+22   Bên                      20        obl            
+23   B                        22        compound       
+24   số                       20        obj            
+25   tiền                     24        nmod           
+26   đặt cọc                  25        nmod           
+27   này                      25        det:pmod       
+28   .                        20        punct          
+
+=======================================================
+
+Mệnh đề: Nếu Bên A đơn phương chấm dứt hợp đồng mà không thực hiện nghĩa vụ báo trước tới bên B thì bên A sẽ phải hoàn trả lại Bên B số tiền đặt cọc và phải bồi thường thêm một khoản bằng chính tiền đặt cọc .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Nếu                      4         mark           
+2    Bên                      4         nsubj          
+3    A đơn phương             4         nsubj          
+4    chấm dứt                 20        advcl          
+5    hợp đồng                 4         obj            
+6    mà                       8         mark           
+7    không                    8         advmod:neg     
+8    thực hiện                20        advcl          
+9    nghĩa vụ                 8         obj            
+10   báo                      9         nmod           
+11   trước                    10        nmod           
+12   tới                      13        case           
+13   bên                      8         obl            
+14   B                        13        compound       
+15   thì                      20        mark           
+16   bên                      20        nsubj          
+17   A                        16        compound       
+18   sẽ                       20        advmod         
+19   phải                     20        aux            
+20   hoàn trả                 0         root           
+21   lại                      20        compound:svc   
+22   Bên                      20        obl            
+23   B                        22        compound       
+24   số                       22        nmod           
+25   tiền                     24        nmod           
+26   đặt cọc                  25        compound       
+27   và                       29        cc             
+28   phải                     29        aux            
+29   bồi thường               20        conj           
+30   thêm                     29        compound:svc   
+31   một                      32        nummod         
+32   khoản                    29        obj            
+33   bằng                     35        case           
+34   chính                    35        discourse      
+35   tiền                     29        obl            
+36   đặt cọc                  35        compound:vmod  
+37   .                        20        punct          
+
+=======================================================
+
+Mệnh đề: Tiền đặt cọc của Bên B sẽ không được dùng để thanh toán tiền thuê .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Tiền                     9         nsubj:pass     
+2    đặt cọc                  1         compound:vmod  
+3    của                      4         case           
+4    Bên                      1         nmod:poss      
+5    B                        4         compound       
+6    sẽ                       9         advmod         
+7    không                    9         advmod:neg     
+8    được                     9         aux:pass       
+9    dùng                     0         root           
+10   để                       11        mark:pcomp     
+11   thanh toán               9         advcl:objective
+12   tiền                     11        obj            
+13   thuê                     12        compound:vmod  
+14   .                        9         punct          
+
+=======================================================
+
+Mệnh đề: Nếu Bên B vi phạm Hợp Đồng làm phát sinh thiệt hại cho Bên A thì Bên A có quyền khấu trừ tiền đặt cọc để bù đắp các chi phí khắc phục thiệt hại phát sinh .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Nếu                      6         mark           
+2    Bên                      6         nsubj          
+3    B                        2         compound       
+4    vi phạm                  2         nmod           
+5    Hợp Đồng                 4         obj            
+6    làm                      13        advcl          
+7    phát sinh                6         obj            
+8    thiệt hại                7         acl:subj       
+9    cho                      10        case           
+10   Bên A                    8         obl:comp       
+11   thì                      13        mark           
+12   Bên A                    13        nsubj          
+13   có                       0         root           
+14   quyền                    13        obj            
+15   khấu trừ                 14        acl:subj       
+16   tiền                     15        obj            
+17   đặt cọc                  16        compound       
+18   để                       19        mark:pcomp     
+19   bù đắp                   13        advcl:objective
+20   các                      21        det            
+21   chi phí                  19        obj            
+22   khắc phục                21        acl:subj       
+23   thiệt hại                22        obj            
+24   phát sinh                23        compound       
+25   .                        13        punct          
+
+=======================================================
+
+Mệnh đề: Mức chi phí bù đắp thiệt hại sẽ được Các Bên thống nhất bằng văn bản .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Mức                      6         nsubj          
+2    chi phí                  1         nmod           
+3    bù đắp                   1         nmod           
+4    thiệt hại                3         obj            
+5    sẽ                       6         advmod         
+6    được                     0         root           
+7    Các                      8         det            
+8    Bên                      6         obj            
+9    thống nhất               8         nmod           
+10   bằng                     11        case           
+11   văn bản                  6         obl            
+12   .                        6         punct          
+
+=======================================================
+
+Mệnh đề: Vào thời điểm kết thúc thời hạn thuê hoặc kể từ ngày chấm dứt Hợp đồng , Bên A sẽ hoàn lại cho Bên B số tiền đặt cọc .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Vào                      2         case           
+2    thời điểm                15        obl:tmod       
+3    kết thúc                 2         acl:subj       
+4    thời hạn                 3         obj            
+5    thuê                     4         compound:vmod  
+6    hoặc                     7         cc             
+7    kể                       2         conj           
+8    từ                       9         case           
+9    ngày                     7         obl:comp       
+10   chấm dứt                 9         acl:subj       
+11   Hợp đồng                 10        obj            
+12   ,                        15        punct          
+13   Bên A                    15        nsubj          
+14   sẽ                       15        advmod         
+15   hoàn                     0         root           
+16   lại                      15        compound:svc   
+17   cho                      18        case           
+18   Bên                      15        obl:comp       
+19   B                        18        compound       
+20   số                       15        obj            
+21   tiền                     20        nmod           
+22   đặt cọc                  21        compound:vmod  
+23   .                        15        punct          
+
+=======================================================
+
+Mệnh đề: Sau khi đã khấu trừ khoản tiền chi phí để khắc phục thiệt hại ( .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Sau                      2         case           
+2    khi                      4         obl:tmod       
+3    đã                       4         advmod         
+4    khấu trừ                 0         root           
+5    khoản                    4         obj            
+6    tiền                     5         nmod           
+7    chi phí                  6         nmod           
+8    để                       9         mark:pcomp     
+9    khắc phục                4         advcl:objective
+10   thiệt hại                9         obj            
+11   (                        4         punct          
+12   .                        4         punct          
+
+=======================================================
+
+Mệnh đề: Tiền thuê nhà : .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Tiền                     0         root           
+2    thuê                     1         acl:subj       
+3    nhà                      2         obj            
+4    :                        1         punct          
+5    .                        1         punct          
+
+=======================================================
+
+Mệnh đề: 5.1 Tiền thuê nhà đối với diện tích thuê nêu tại mục 1.1 Điều 1 là : 10000000 VNĐ / tháng ( Bằng chữ : Mười triệu đồng ) .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    5.1                      0         root           
+2    Tiền                     1         nmod           
+3    thuê                     2         acl:subj       
+4    nhà                      3         obj            
+5    đối với                  6         case           
+6    diện tích                3         obl            
+7    thuê                     6         compound       
+8    nêu                      7         obj            
+9    tại                      10        case           
+10   mục                      3         obl            
+11   1.1                      10        compound       
+12   Điều                     10        nmod           
+13   1                        12        nummod         
+14   là                       12        compound       
+15   :                        17        punct          
+16   10000000                 17        nummod         
+17   VNĐ                      1         appos          
+18   /                        17        punct          
+19   tháng                    17        nmod           
+20   (                        22        punct          
+21   Bằng                     22        case           
+22   chữ                      17        nmod           
+23   :                        25        punct          
+24   Mười triệu               25        nummod         
+25   đồng                     21        nmod           
+26   )                        25        punct          
+27   .                        1         punct          
+
+=======================================================
+
+Mệnh đề: 5.2 Tiền thuê nhà không bao gồm chi phí khác như tiền điện , nước , vệ sinh ....
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    5.2                      2         det            
+2    Tiền                     6         nsubj          
+3    thuê                     2         acl:subj       
+4    nhà                      3         obj            
+5    không                    6         advmod:neg     
+6    bao gồm                  0         root           
+7    chi phí                  6         obj            
+8    khác                     7         amod           
+9    như                      10        case           
+10   tiền                     6         obl            
+11   điện                     10        compound       
+12   ,                        13        punct          
+13   nước                     10        conj           
+14   ,                        15        punct          
+15   vệ sinh                  10        conj           
+16   ....                     6         punct          
+
+=======================================================
+
+Mệnh đề: Khoản tiền này sẽ do bên B trả theo khối lượng , công suất sử dụng thực tế của Bên B hàng tháng , được tính theo đơn giá của nhà nước .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Khoản                    8         nsubj          
+2    tiền                     8         nsubj          
+3    này                      1         det:pmod       
+4    sẽ                       8         advmod         
+5    do                       8         case           
+6    bên                      8         obl            
+7    B                        6         nmod           
+8    trả                      0         root           
+9    theo                     10        case           
+10   khối lượng               8         obl:comp       
+11   ,                        12        punct          
+12   công suất                8         conj           
+13   sử dụng                  12        acl:subj       
+14   thực tế                  13        obj            
+15   của                      16        case           
+16   Bên                      13        obl            
+17   B                        16        compound       
+18   hàng                     19        nummod         
+19   tháng                    16        nmod           
+20   ,                        22        punct          
+21   được                     22        aux:pass       
+22   tính                     8         conj           
+23   theo                     24        case           
+24   đơn giá                  22        obl:comp       
+25   của                      26        case           
+26   nhà nước                 24        nmod:poss      
+27   .                        8         punct          
+
+=======================================================
+
+Mệnh đề: 5.3 Trong trường hợp Bên B không thanh toán tiền thuê nhà đúng thời hạn nêu trên , Bên B phải trả thêm tiền lãi chậm trả theo mức phạt 1 % mỗi ngày tính trên tổng số tiền chậm thanh toán .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    5.3                      7         nsubj          
+2    Trong                    3         case           
+3    trường hợp               7         obl            
+4    Bên                      3         nmod           
+5    B                        4         compound       
+6    không                    7         advmod:neg     
+7    thanh toán               0         root           
+8    tiền                     7         obj            
+9    thuê                     8         acl:subj       
+10   nhà                      9         obj            
+11   đúng                     7         acomp          
+12   thời hạn                 13        nummod         
+13   nêu                      11        obl:adj        
+14   trên                     13        compound       
+15   ,                        19        punct          
+16   Bên                      19        nsubj          
+17   B                        16        compound       
+18   phải                     19        aux            
+19   trả                      7         conj           
+20   thêm                     19        compound:svc   
+21   tiền                     19        obj            
+22   lãi                      21        nmod           
+23   chậm                     22        amod           
+24   trả                      21        acl:subj       
+25   theo                     26        case           
+26   mức                      24        obl:comp       
+27   phạt                     26        compound       
+28   1                        27        nummod         
+29   %                        28        flat:number    
+30   mỗi                      31        det            
+31   ngày                     26        nmod           
+32   tính                     31        acl:subj       
+33   trên                     34        case           
+34   tổng số                  32        obl            
+35   tiền                     34        compound       
+36   chậm                     35        amod           
+37   thanh toán               35        nmod           
+38   .                        7         punct          
+
+=======================================================
+
+Mệnh đề: Nếu Bên B chậm thanh toán quá 15 ngày kể từ ngày đến hạn thanh toán , Bên A có quyền đơn phương chấm dứt hợp đồng thuê nhà .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Nếu                      5         mark           
+2    Bên                      5         nsubj          
+3    B                        2         compound       
+4    chậm                     5         advmod         
+5    thanh toán               17        advcl          
+6    quá                      8         advmod         
+7    15                       8         nummod         
+8    ngày                     5         obl:tmod       
+9    kể                       8         acl:subj       
+10   từ                       11        case           
+11   ngày                     9         obl:tmod       
+12   đến                      13        case           
+13   hạn                      11        nmod           
+14   thanh toán               13        compound       
+15   ,                        17        punct          
+16   Bên A                    17        nsubj          
+17   có                       0         root           
+18   quyền                    17        obj            
+19   đơn phương               18        compound       
+20   chấm dứt                 17        xcomp          
+21   hợp đồng                 20        obj            
+22   thuê                     20        xcomp          
+23   nhà                      22        obj            
+24   .                        17        punct          
+
+=======================================================
+
+Mệnh đề: Bên B vẫn phải chịu trách nhiệm thanh toán toàn bộ khoản nợ cũng như các chi phí phát sinh .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Bên                      5         nsubj          
+2    B                        1         compound       
+3    vẫn                      5         advmod         
+4    phải                     5         aux            
+5    chịu                     0         root           
+6    trách nhiệm              5         obj            
+7    thanh toán               6         acl:subj       
+8    toàn bộ                  9         det            
+9    khoản                    7         obj            
+10   nợ                       9         nmod           
+11   cũng                     14        advmod         
+12   như                      14        case           
+13   các                      14        det            
+14   chi phí                  9         obl            
+15   phát sinh                14        amod           
+16   .                        5         punct          
+
+=======================================================
+
+Mệnh đề: Phương thức thanh toán tiền thuê nhà .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Phương thức              2         nsubj          
+2    thanh toán               0         root           
+3    tiền                     2         obj            
+4    thuê                     2         xcomp          
+5    nhà                      4         obj            
+6    .                        2         punct          
+
+=======================================================
+
+Mệnh đề: 6.1 Tiền thuê nhà được thanh toán theo 01 ( một ) tháng / lần vào ngày 05 ( năm ) hàng tháng .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    6.1                      2         det:clf        
+2    Tiền                     6         nsubj:pass     
+3    thuê                     2         acl:subj       
+4    nhà                      3         obj            
+5    được                     6         aux:pass       
+6    thanh toán               0         root           
+7    theo                     8         case           
+8    01                       6         obl:comp       
+9    (                        10        punct          
+10   một                      8         appos:nmod     
+11   )                        10        punct          
+12   tháng                    8         nmod           
+13   /                        12        punct          
+14   lần                      12        nmod           
+15   vào                      16        case           
+16   ngày                     12        nmod           
+17   05                       16        compound       
+18   (                        19        punct          
+19   năm                      16        appos:nmod     
+20   )                        19        punct          
+21   hàng                     22        nummod         
+22   tháng                    16        nmod           
+23   .                        6         punct          
+
+=======================================================
+
+Mệnh đề: 6.2 Các chi phí khác được bên B tự thanh toán với các cơ quan , đơn vị có liên quan .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    6.2                      3         det            
+2    Các                      3         det            
+3    chi phí                  9         nsubj          
+4    khác                     3         amod           
+5    được                     9         aux:pass       
+6    bên                      9         obl:agent      
+7    B                        6         nmod           
+8    tự                       9         advmod         
+9    thanh toán               0         root           
+10   với                      12        case           
+11   các                      12        det            
+12   cơ quan                  9         obl:with       
+13   ,                        15        punct          
+14   đơn vị                   15        nsubj          
+15   có                       9         conj           
+16   liên quan                15        xcomp          
+17   .                        9         punct          
+
+=======================================================
+
+Mệnh đề: Khi được yêu cầu .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Khi                      0         root           
+2    được                     3         aux:pass       
+3    yêu cầu                  1         acl:tmod       
+4    .                        1         punct          
+
+=======================================================
+
+Mệnh đề: 6.3 Việc thanh toán tiền thuê nhà được thực hiện bằng đồng tiền Việt Nam theo hình thức trả trực tiếp bằng tiền mặt .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    6.3                      2         det            
+2    Việc                     8         nsubj          
+3    thanh toán               2         acl:subj       
+4    tiền                     3         obj            
+5    thuê                     3         advcl:objective
+6    nhà                      5         obj            
+7    được                     8         aux:pass       
+8    thực hiện                0         root           
+9    bằng                     10        case           
+10   đồng tiền                8         obl            
+11   Việt Nam                 10        compound       
+12   theo                     13        case           
+13   hình thức                10        nmod           
+14   trả                      13        acl:subj       
+15   trực tiếp                14        acomp          
+16   bằng                     17        case           
+17   tiền mặt                 14        obl            
+18   .                        8         punct          
+
+=======================================================
+
+Mệnh đề: Quyền và nghĩa vụ của bên cho thuê nhà .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Quyền                    0         root           
+2    và                       3         cc             
+3    nghĩa vụ                 1         conj           
+4    của                      5         case           
+5    bên                      1         nmod:poss      
+6    cho                      5         acl:subj       
+7    thuê                     6         xcomp          
+8    nhà                      7         obj            
+9    .                        1         punct          
+
+=======================================================
+
+Mệnh đề: - Yêu cầu Bên B thanh toán tiền thuê và chi phí khác đầy đủ , đúng hạn theo thỏa thuận trong Hợp Đồng ; .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        2         punct          
+2    Yêu cầu                  0         root           
+3    Bên                      2         nmod           
+4    B                        3         compound       
+5    thanh toán               2         acl:subj       
+6    tiền                     5         obj            
+7    thuê                     6         compound:vmod  
+8    và                       9         cc             
+9    chi phí                  6         conj           
+10   khác                     9         amod           
+11   đầy đủ                   10        compound       
+12   ,                        13        punct          
+13   đúng                     5         conj           
+14   hạn                      13        obj            
+15   theo                     16        case           
+16   thỏa thuận               13        obl:comp       
+17   trong                    18        case           
+18   Hợp Đồng                 16        nmod           
+19   ;                        13        punct          
+20   .                        2         punct          
+
+=======================================================
+
+Mệnh đề: - Yêu cầu Bên B phải sửa chữa phần hư hỏng , thiệt hại do lỗi của Bên B gây ra .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        6         punct          
+2    Yêu cầu                  6         nsubj          
+3    Bên                      2         nmod           
+4    B                        3         compound       
+5    phải                     6         aux            
+6    sửa chữa                 0         root           
+7    phần                     6         obj            
+8    hư hỏng                  7         nmod           
+9    ,                        10        punct          
+10   thiệt hại                6         conj           
+11   do                       16        mark           
+12   lỗi                      16        nsubj          
+13   của                      14        case           
+14   Bên                      12        nmod:poss      
+15   B                        14        compound       
+16   gây                      6         conj           
+17   ra                       16        compound:dir   
+18   .                        6         punct          
+
+=======================================================
+
+Mệnh đề: Nghĩa vụ của .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Nghĩa vụ                 0         root           
+2    của                      1         nmod           
+3    .                        1         punct          
+
+=======================================================
+
+Mệnh đề: - Bàn giao diện tích thuê cho Bên B theo đúng thời gian quy định trong Hợp đồng ; .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        4         punct          
+2    Bàn giao                 3         det:clf        
+3    diện tích                4         nsubj          
+4    thuê                     0         root           
+5    cho                      6         case           
+6    Bên                      4         obl            
+7    B                        6         compound       
+8    theo                     6         case           
+9    đúng                     8         acomp          
+10   thời gian                8         obj            
+11   quy định                 10        nmod           
+12   trong                    13        case           
+13   Hợp đồng                 10        obl            
+14   ;                        4         punct          
+15   .                        4         punct          
+
+=======================================================
+
+Mệnh đề: - Đảm bảo việc cho thuê theo Hợp đồng này là đúng quy định của pháp luật ; .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        10        punct          
+2    Đảm bảo                  3         det            
+3    việc                     10        nsubj          
+4    cho                      3         acl:subj       
+5    thuê                     4         xcomp          
+6    theo                     7         case           
+7    Hợp đồng                 5         obl:comp       
+8    này                      7         det:pmod       
+9    là                       10        cop            
+10   đúng                     0         root           
+11   quy định                 10        obj            
+12   của                      13        case           
+13   pháp luật                11        nmod:poss      
+14   ;                        10        punct          
+15   .                        10        punct          
+
+=======================================================
+
+Mệnh đề: - Đảm bảo cho Bên B thực hiện quyền sử dụng diện tích thuê một cách độc lập và liên tục trong suốt thời hạn thuê .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        2         punct          
+2    Đảm bảo                  0         root           
+3    cho                      4         case           
+4    Bên                      2         obl:comp       
+5    B                        4         compound       
+6    thực hiện                2         xcomp          
+7    quyền                    6         obj            
+8    sử dụng                  7         acl:subj       
+9    diện tích                8         obj            
+10   thuê                     9         acl:subj       
+11   một cách                 10        obj            
+12   độc lập                  11        nmod           
+13   và                       14        cc             
+14   liên tục                 6         conj           
+15   trong                    17        case           
+16   suốt                     17        advmod:adj     
+17   thời hạn                 14        obl            
+18   thuê                     17        compound       
+19   .                        2         punct          
+
+=======================================================
+
+Mệnh đề: Trừ trường hợp vi phạm pháp luật và / hoặc các quy định của Hợp đồng này .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Trừ                      0         root           
+2    trường hợp               1         obj            
+3    vi phạm                  2         nmod           
+4    pháp luật                3         nmod           
+5    và                       3         nummod         
+6    /                        3         punct          
+7    hoặc                     9         cc             
+8    các                      9         det            
+9    quy định                 2         conj           
+10   của                      11        case           
+11   Hợp đồng                 2         nmod:poss      
+12   này                      11        det:pmod       
+13   .                        1         punct          
+
+=======================================================
+
+Mệnh đề: - Không xâm phạm trái phép đến tài sản của Bên B trong phần diện tích thuê .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        3         punct          
+2    Không                    3         advmod:neg     
+3    xâm phạm                 0         root           
+4    trái phép                3         advmod:adj     
+5    đến                      6         case           
+6    tài sản                  3         obl            
+7    của                      8         case           
+8    Bên                      6         nmod:poss      
+9    B                        8         compound       
+10   trong                    11        case           
+11   phần                     6         obl            
+12   diện tích                11        nmod           
+13   thuê                     12        amod           
+14   .                        3         punct          
+
+=======================================================
+
+Mệnh đề: Nếu Bên A có những hành vi vi phạm gây thiệt hại cho Bên B trong thời gian thuê thì Bên A phải bồi thường .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Nếu                      3         mark           
+2    Bên A                    3         nsubj          
+3    có                       18        advcl          
+4    những                    5         det            
+5    hành vi                  3         obj            
+6    vi phạm                  5         nmod           
+7    gây                      5         acl:subj       
+8    thiệt hại                7         obj            
+9    cho                      10        case           
+10   Bên                      8         obl:comp       
+11   B                        10        compound       
+12   trong                    13        case           
+13   thời gian                8         obl            
+14   thuê                     13        amod           
+15   thì                      18        mark           
+16   Bên A                    18        nsubj          
+17   phải                     18        aux            
+18   bồi thường               0         root           
+19   .                        18        punct          
+
+=======================================================
+
+Mệnh đề: - Tuân thủ các nghĩa vụ khác theo thỏa thuận tại Hợp đồng này hoặc / và các văn bản kèm theo Hợp đồng này ; hoặc / và theo quy định của pháp luật Việt Nam .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        2         punct          
+2    Tuân thủ                 0         root           
+3    các                      4         det            
+4    nghĩa vụ                 2         obj            
+5    khác                     4         amod           
+6    theo                     4         acl:subj       
+7    thỏa thuận               6         obj            
+8    tại                      9         case           
+9    Hợp đồng                 6         obl            
+10   này                      9         det:pmod       
+11   hoặc                     16        nummod         
+12   /                        16        punct          
+13   và                       15        cc             
+14   các                      15        det            
+15   văn bản                  16        nsubj          
+16   kèm                      2         parataxis      
+17   theo                     18        case           
+18   Hợp đồng                 16        obl:comp       
+19   này                      18        det:pmod       
+20   ;                        16        punct          
+21   hoặc                     16        parataxis      
+22   /                        21        punct          
+23   và                       21        flat:number    
+24   theo                     25        case           
+25   quy định                 16        obl            
+26   của                      27        case           
+27   pháp luật                25        nmod:poss      
+28   Việt Nam                 27        compound       
+29   .                        2         punct          
+
+=======================================================
+
+Mệnh đề: Quyền và nghĩa vụ của bên thuê nhà .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Quyền                    0         root           
+2    và                       3         cc             
+3    nghĩa vụ                 1         conj           
+4    của                      5         case           
+5    bên                      1         nmod:poss      
+6    thuê                     5         nmod           
+7    nhà                      6         obj            
+8    .                        1         punct          
+
+=======================================================
+
+Mệnh đề: - Nhận bàn giao diện tích thuê theo đúng thỏa thuận trong Hợp đồng ; .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        3         punct          
+2    Nhận                     3         nsubj          
+3    bàn giao                 0         root           
+4    diện tích                3         obj            
+5    thuê                     4         acl:subj       
+6    theo                     7         case           
+7    đúng                     5         obl            
+8    thỏa thuận               7         obj            
+9    trong                    10        case           
+10   Hợp đồng                 7         obl            
+11   ;                        5         punct          
+12   .                        3         punct          
+
+=======================================================
+
+Mệnh đề: - Được sử dụng phần diện tích thuê làm nơi ở và các hoạt động hợp pháp khác ; .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        3         punct          
+2    Được                     3         advmod         
+3    sử dụng                  0         root           
+4    phần                     3         obj            
+5    diện tích                3         obj            
+6    thuê                     5         amod           
+7    làm                      5         acl:subj       
+8    nơi                      7         obj            
+9    ở                        8         compound:vmod  
+10   và                       12        cc             
+11   các                      12        det            
+12   hoạt động                7         obl            
+13   hợp pháp                 12        amod           
+14   khác                     12        amod           
+15   ;                        3         punct          
+16   .                        3         punct          
+
+=======================================================
+
+Mệnh đề: - Yêu cầu Bên A sửa chữa kịp thời những hư hỏng không phải do lỗi của Bên B trong phần diện tích thuê để bảo đảm an toàn ; .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        4         punct          
+2    Yêu cầu                  4         nsubj          
+3    Bên A                    4         nsubj          
+4    sửa chữa                 0         root           
+5    kịp thời                 4         advmod:adj     
+6    những                    7         det            
+7    hư hỏng                  4         obj            
+8    không                    9         advmod:neg     
+9    phải                     4         aux            
+10   do                       11        case           
+11   lỗi                      9         obl            
+12   của                      13        case           
+13   Bên                      11        nmod:poss      
+14   B                        13        compound       
+15   trong                    16        case           
+16   phần                     11        obl            
+17   diện tích                16        compound       
+18   thuê                     17        acl:subj       
+19   để                       20        mark:pcomp     
+20   bảo đảm                  9         advcl:objective
+21   an toàn                  20        obj            
+22   ;                        20        punct          
+23   .                        4         punct          
+
+=======================================================
+
+Mệnh đề: - Được tháo dỡ và đem ra khỏi phần diện tích thuê các tài sản , trang thiết bị của Bên B đã lắp đặt trong phần diện tích thuê .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        2         punct          
+2    Được                     3         advmod         
+3    tháo dỡ                  0         root           
+4    và                       5         cc             
+5    đem                      3         conj           
+6    ra                       5         compound:svc   
+7    khỏi                     6         compound:svc   
+8    phần                     6         obj            
+9    diện tích                5         obj            
+10   thuê                     9         acl:subj       
+11   các                      12        det            
+12   tài sản                  10        obj            
+13   ,                        14        punct          
+14   trang thiết bị           19        nsubj          
+15   của                      16        case           
+16   Bên                      14        nmod:poss      
+17   B                        16        compound       
+18   đã                       19        advmod         
+19   lắp đặt                  2         parataxis      
+20   trong                    21        case           
+21   phần                     19        obl            
+22   diện tích                19        obl            
+23   thuê                     22        amod           
+24   .                        19        punct          
+
+=======================================================
+
+Mệnh đề: Khi hết thời hạn thuê hoặc đơn phương chấm dứt hợp đồng .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Khi                      7         obl:tmod       
+2    hết                      1         acl:tmod       
+3    thời hạn                 2         obj            
+4    thuê                     3         compound:vmod  
+5    hoặc                     6         cc             
+6    đơn phương               7         nsubj          
+7    chấm dứt                 0         root           
+8    hợp đồng                 7         obj            
+9    .                        7         punct          
+
+=======================================================
+
+Mệnh đề: - Sử dụng diện tích thuê đúng mục đích đã thỏa thuận , giữ gìn nhà ở và có trách nhiệm trong việc sửa chữa những hư hỏng do mình gây ra ; .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        8         punct          
+2    Sử dụng                  3         det:clf        
+3    diện tích                8         nsubj          
+4    thuê                     3         acl:subj       
+5    đúng                     4         acomp          
+6    mục đích                 5         obj            
+7    đã                       8         advmod         
+8    thỏa thuận               0         root           
+9    ,                        12        punct          
+10   giữ gìn                  12        nsubj          
+11   nhà                      10        nmod           
+12   ở                        8         conj           
+13   và                       14        cc             
+14   có                       8         conj           
+15   trách nhiệm              14        obj            
+16   trong                    17        case           
+17   việc                     14        obl            
+18   sửa chữa                 17        acl:subj       
+19   những                    20        det            
+20   hư hỏng                  18        obj            
+21   do                       23        mark           
+22   mình                     23        nsubj          
+23   gây                      20        acl:relcl      
+24   ra                       23        compound:dir   
+25   ;                        23        punct          
+26   .                        8         punct          
+
+=======================================================
+
+Mệnh đề: - Thanh toán tiền đặt cọc , tiền thuê đầy đủ , đúng thời hạn đã thỏa thuận ; .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        13        punct          
+2    Thanh toán               0         root           
+3    tiền                     2         obj            
+4    đặt cọc                  3         compound:vmod  
+5    ,                        7         punct          
+6    tiền                     7         nsubj          
+7    thuê                     4         conj           
+8    đầy đủ                   7         obj            
+9    ,                        10        punct          
+10   đúng                     13        obl:tmod       
+11   thời hạn                 10        obj            
+12   đã                       13        advmod         
+13   thỏa thuận               4         parataxis      
+14   ;                        13        punct          
+15   .                        2         punct          
+
+=======================================================
+
+Mệnh đề: - Trả lại diện tích thuê cho Bên A .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        2         punct          
+2    Trả                      0         root           
+3    lại                      2         advmod         
+4    diện tích                2         obj            
+5    thuê                     4         acl:subj       
+6    cho                      7         case           
+7    Bên A                    5         obl:comp       
+8    .                        2         punct          
+
+=======================================================
+
+Mệnh đề: Khi hết thời hạn thuê hoặc chấm dứt Hợp đồng thuê ; .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Khi                      0         root           
+2    hết                      1         acl:tmod       
+3    thời hạn                 2         obj            
+4    thuê                     3         compound:vmod  
+5    hoặc                     6         cc             
+6    chấm dứt                 4         conj           
+7    Hợp đồng                 6         obj            
+8    thuê                     7         compound:vmod  
+9    ;                        1         punct          
+10   .                        8         punct          
+
+=======================================================
+
+Mệnh đề: - Mọi việc sửa chữa , cải tạo , lắp đặt bổ sung các trang thiết bị làm ảnh hưởng đến kết cấu của căn phòng … , Bên B phải có văn bản thông báo cho Bên A và chỉ được tiến hành các công việc này .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        24        punct          
+2    Mọi                      3         det            
+3    việc                     9         nsubj          
+4    sửa chữa                 3         amod           
+5    ,                        6         punct          
+6    cải tạo                  4         conj           
+7    ,                        8         punct          
+8    lắp đặt                  4         conj           
+9    bổ sung                  0         root           
+10   các                      11        det            
+11   trang thiết bị           9         obj            
+12   làm                      11        acl:subj       
+13   ảnh hưởng                12        obj            
+14   đến                      15        case           
+15   kết cấu                  13        obl:comp       
+16   của                      18        case           
+17   căn                      18        det:clf        
+18   phòng                    15        nmod:poss      
+19   …                        18        nmod           
+20   ,                        24        punct          
+21   Bên                      24        nsubj          
+22   B                        21        compound       
+23   phải                     24        aux            
+24   có                       9         conj           
+25   văn bản                  24        obj            
+26   thông báo                25        acl:subj       
+27   cho                      28        case           
+28   Bên A                    26        obl:comp       
+29   và                       32        cc             
+30   chỉ                      32        advmod         
+31   được                     32        aux:pass       
+32   tiến hành                24        conj           
+33   các                      34        det            
+34   công việc                32        obj            
+35   này                      34        det:pmod       
+36   .                        24        punct          
+
+=======================================================
+
+Mệnh đề: Sau khi có sự đồng ý bằng văn bản của Bên A ; .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Sau                      2         case           
+2    khi                      3         obl            
+3    có                       0         root           
+4    sự                       3         obj            
+5    đồng ý                   4         acl:subj       
+6    bằng                     7         case           
+7    văn bản                  4         obl            
+8    của                      9         case           
+9    Bên A                    7         nmod:poss      
+10   ;                        3         punct          
+11   .                        3         punct          
+
+=======================================================
+
+Mệnh đề: - Tuân thủ một cách chặt chẽ quy định tại Hợp đồng này và các quy định của pháp luật Việt Nam .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        4         punct          
+2    Tuân thủ                 4         nsubj          
+3    một cách                 4         nsubj          
+4    chặt chẽ                 0         root           
+5    quy định                 4         obj            
+6    tại                      7         case           
+7    Hợp đồng                 4         obl            
+8    này                      7         det:pmod       
+9    và                       11        cc             
+10   các                      11        det            
+11   quy định                 4         conj           
+12   của                      13        case           
+13   pháp luật                11        nmod:poss      
+14   Việt Nam                 13        compound       
+15   .                        4         punct          
+
+=======================================================
+
+Mệnh đề: Đơn phương chấm dứt hợp đồng thuê nhà : .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Đơn phương               2         nsubj          
+2    chấm dứt                 0         root           
+3    hợp đồng                 2         obj            
+4    thuê                     2         xcomp          
+5    nhà                      4         obj            
+6    :                        2         punct          
+7    .                        2         punct          
+
+=======================================================
+
+Mệnh đề: Trong trường hợp một trong Hai Bên muốn đơn phương chấm dứt Hợp đồng trước hạn thì phải thông báo bằng văn bản cho bên kia trước 30 ( ba mươi ) ngày so với ngày mong muốn chấm dứt .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Trong                    2         case           
+2    trường hợp               15        obl            
+3    một                      6         nummod         
+4    trong                    5         case           
+5    Hai                      6         nummod         
+6    Bên                      2         nmod           
+7    muốn                     6         nmod           
+8    đơn phương               6         acl:subj       
+9    chấm dứt                 8         obj            
+10   Hợp đồng                 9         obj            
+11   trước                    12        case           
+12   hạn                      9         obl            
+13   thì                      15        mark           
+14   phải                     15        aux            
+15   thông báo                0         root           
+16   bằng                     17        case           
+17   văn bản                  15        obl            
+18   cho                      19        case           
+19   bên                      15        obl            
+20   kia                      19        det:pmod       
+21   trước                    19        case           
+22   30                       21        nmod           
+23   (                        24        punct          
+24   ba mươi                  22        appos:nmod     
+25   )                        24        punct          
+26   ngày                     22        nmod           
+27   so                       26        nmod           
+28   với                      29        case           
+29   ngày                     27        obl:comp       
+30   mong muốn                29        nmod           
+31   chấm dứt                 30        acomp          
+32   .                        15        punct          
+
+=======================================================
+
+Mệnh đề: Nếu một trong Hai Bên không thực hiện nghĩa vụ thông báo cho Bên kia thì sẽ phải bồi thường cho bên đó một khoản tiền thuê tương đương với thời gian không thông báo và các thiệt hại khác phát sinh do việc chấm dứt Hợp đồng trái quy định .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Nếu                      7         mark           
+2    một                      5         nummod         
+3    trong                    4         case           
+4    Hai                      5         nummod         
+5    Bên                      7         nsubj          
+6    không                    7         advmod:neg     
+7    thực hiện                16        advcl          
+8    nghĩa vụ                 7         obj            
+9    thông báo                8         nmod           
+10   cho                      11        case           
+11   Bên                      7         obl:comp       
+12   kia                      11        det:pmod       
+13   thì                      16        mark           
+14   sẽ                       16        advmod         
+15   phải                     16        aux            
+16   bồi thường               0         root           
+17   cho                      18        case           
+18   bên                      16        obl:comp       
+19   đó                       18        compound       
+20   một                      22        nummod         
+21   khoản                    20        clf            
+22   tiền                     16        obj            
+23   thuê                     22        acl:subj       
+24   tương đương              23        acomp          
+25   với                      26        case           
+26   thời gian                24        obl:comp       
+27   không                    28        advmod:neg     
+28   thông báo                26        nmod           
+29   và                       33        cc             
+30   các                      31        det            
+31   thiệt hại                28        conj           
+32   khác                     31        amod           
+33   phát sinh                31        acl:subj       
+34   do                       35        case           
+35   việc                     33        obl            
+36   chấm dứt                 35        acl:subj       
+37   Hợp đồng                 36        obj            
+38   trái                     37        compound       
+39   quy định                 37        nmod           
+40   .                        16        punct          
+
+=======================================================
+
+Mệnh đề: Điều khoản thi hành .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Điều khoản               2         nsubj          
+2    thi hành                 0         root           
+3    .                        2         punct          
+
+=======================================================
+
+Mệnh đề: - Hợp đồng này có hiệu lực kể từ ngày hai bên cùng ký kết ; .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        4         punct          
+2    Hợp đồng                 4         nsubj          
+3    này                      2         det:pmod       
+4    có                       0         root           
+5    hiệu lực                 4         obj            
+6    kể                       4         xcomp          
+7    từ                       8         case           
+8    ngày                     6         obl:tmod       
+9    hai                      10        nummod         
+10   bên                      8         nmod           
+11   cùng                     12        advmod         
+12   ký kết                   8         nmod           
+13   ;                        4         punct          
+14   .                        4         punct          
+
+=======================================================
+
+Mệnh đề: - Các Bên cam kết thực hiện nghiêm chỉnh và đầy đủ các thỏa thuận trong Hợp đồng này trên tinh thần hợp tác , thiện chí ; .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        5         punct          
+2    Các                      3         det            
+3    Bên                      5         nsubj          
+4    cam kết                  5         nsubj          
+5    thực hiện                0         root           
+6    nghiêm chỉnh             5         obj            
+7    và                       8         cc             
+8    đầy đủ                   5         conj           
+9    các                      10        det            
+10   thỏa thuận               8         obj            
+11   trong                    12        case           
+12   Hợp đồng                 10        obl            
+13   này                      12        det:pmod       
+14   trên                     15        case           
+15   tinh thần                10        obl            
+16   hợp tác                  15        nmod           
+17   ,                        18        punct          
+18   thiện chí                15        conj           
+19   ;                        5         punct          
+20   .                        5         punct          
+
+=======================================================
+
+Mệnh đề: - Mọi sửa đổi , bổ sung đối với bất kỳ điều khoản nào của Hợp đồng phải được lập thành văn bản , có đầy đủ chữ ký của mỗi Bên .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        14        punct          
+2    Mọi                      3         det            
+3    sửa đổi                  14        nsubj          
+4    ,                        14        punct          
+5    bổ sung                  14        nsubj          
+6    đối với                  8         case           
+7    bất kỳ                   8         det            
+8    điều khoản               14        obl            
+9    nào                      8         det:pmod       
+10   của                      11        case           
+11   Hợp đồng                 8         nmod:poss      
+12   phải                     14        aux            
+13   được                     14        aux:pass       
+14   lập                      0         root           
+15   thành                    16        case           
+16   văn bản                  14        obj            
+17   ,                        18        punct          
+18   có                       14        conj           
+19   đầy đủ                   20        det:clf        
+20   chữ ký                   18        obj            
+21   của                      23        case           
+22   mỗi                      23        det            
+23   Bên                      20        nmod:poss      
+24   .                        14        punct          
+
+=======================================================
+
+Mệnh đề: Văn bản sửa đổi bổ sung Hợp đồng có giá trị pháp lý như Hợp đồng , là một phần không tách rời của Hợp đồng này .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    Văn bản                  3         nsubj          
+2    sửa đổi                  3         nsubj          
+3    bổ sung                  0         root           
+4    Hợp đồng                 3         obj            
+5    có                       3         xcomp          
+6    giá trị                  5         obj            
+7    pháp lý                  6         nmod           
+8    như                      9         case           
+9    Hợp đồng                 5         obl            
+10   ,                        13        punct          
+11   là                       13        cop            
+12   một                      13        nummod         
+13   phần                     3         conj           
+14   không                    15        advmod:neg     
+15   tách                     13        acl:subj       
+16   rời                      15        obj            
+17   của                      18        case           
+18   Hợp đồng                 16        nmod:poss      
+19   này                      18        det:pmod       
+20   .                        3         punct          
+
+=======================================================
+
+Mệnh đề: - Hợp đồng được lập thành 02 ( hai ) bản có giá trị như nhau , mỗi Bên giữ 01 ( một ) bản để thực hiện .
+ID   Token                    Head      Rel            
+-------------------------------------------------------
+1    -                        4         punct          
+2    Hợp đồng                 4         nsubj:pass     
+3    được                     4         aux:pass       
+4    lập                      0         root           
+5    thành                    4         obj            
+6    02                       5         compound       
+7    (                        8         punct          
+8    hai                      6         appos:nmod     
+9    )                        8         punct          
+10   bản                      11        nsubj          
+11   có                       4         conj           
+12   giá trị                  11        obj            
+13   như                      14        case           
+14   nhau                     12        nmod           
+15   ,                        17        punct          
+16   mỗi                      17        det            
+17   Bên                      11        conj           
+18   giữ                      17        nmod           
+19   01                       18        compound       
+20   (                        21        punct          
+21   một                      19        appos:nmod     
+22   )                        21        punct          
+23   bản                      18        nmod           
+24   để                       25        mark:pcomp     
+25   thực hiện                11        advcl:objective
+26   .                        4         punct          
+
+=======================================================
+
